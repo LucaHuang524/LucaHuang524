@@ -31,7 +31,7 @@ Student in Rome. I'm learning machine learning from the ground up and I'm intere
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/LucaHuang524/LucaHuang524/main/assets/tools.svg" alt="Python, PyTorch, Jupyter, Git, GitHub, VS Code" />
+  <img src="https://raw.githubusercontent.com/LucaHuang524/LucaHuang524/main/assets/tools.svg" alt="Python, PyTorch, Jupyter, HTML, CSS, Git, GitHub, VS Code" />
 </p>
 
 <br />
