@@ -12,13 +12,7 @@
 
 <br />
 
-Student in Rome. I'm learning machine learning from the ground up and I'm interested in quantum computing.
-
-**Right now**
-- working through Andrej Karpathy's *Neural Networks: Zero to Hero*, currently on micrograd
-- small language models: how they handle memory and learn from data
-- an assistant that helps people new to a country with their phone, forms and paperwork
-- object-oriented programming in Python
+Student in Rome. I'm learning machine learning and I'm interested in quantum computing.
 
 <br />
 
